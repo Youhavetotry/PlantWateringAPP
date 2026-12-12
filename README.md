@@ -13,6 +13,20 @@ A cross-platform mobile and web app that monitors a potted plant through a Raspb
 | --- | --- |
 | [![System demo video](https://img.youtube.com/vi/61tbjj9-kjY/hqdefault.jpg)](https://youtu.be/61tbjj9-kjY) | [![Short demo video](https://img.youtube.com/vi/udyT5ngmDbk/hqdefault.jpg)](https://youtube.com/shorts/udyT5ngmDbk) |
 
+## Screenshots
+
+The app's interface is in Traditional Chinese.
+
+| Watering | Sensors | Camera | Plant selection |
+| --- | --- | --- | --- |
+| <img src="docs/images/app-home.png" alt="Watering screen with live soil moisture, temperature and humidity, pump buttons, plant health tip and watering stats" width="200"> | <img src="docs/images/app-sensors.png" alt="Sensor screen with status, trend and min/max/average for each sensor" width="200"> | <img src="docs/images/app-camera.png" alt="Camera screen showing the latest plant photo, scheduled mode switch and manual capture button" width="200"> | <img src="docs/images/app-plant-selection.png" alt="Plant selection screen with search and 10 plant types" width="200"> |
+
+**Hardware prototype:** Raspberry Pi with sensors on a breadboard, the water pump and tubing, and the potted plant. The screen in the back shows the Pi's controller log after a pump command from the app.
+
+<img src="docs/images/hardware-setup.jpg" alt="Hardware prototype: Raspberry Pi, breadboard wiring, water tubing and a potted plant" width="600">
+
+*Screenshots and photo from the team's project documentation in [fluffywinnie/PlantAutoWatering](https://github.com/fluffywinnie/PlantAutoWatering).*
+
 ## Features
 
 - **Live sensor dashboard:** soil moisture, air temperature and air humidity, updated in real time from the Raspberry Pi.
