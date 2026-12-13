@@ -1,50 +1,6 @@
 {
   "rules": {
     ".read": false,
-    ".write": false,
-
-    "sensorData": {
-      ".read": true,
-      ".write": true,
-      "latest": {
-        ".read": true,
-        ".write": true
-      }
-    },
-
-    "waterPump": {
-      ".read": true,
-      ".write": true
-    },
-
-    "photo": {
-      ".read": true,
-      ".write": true
-    },
-
-    "mode": {
-      ".read": true,
-      ".write": true
-    },
-    
-    "thresholds": {
-      ".read": true,
-      ".write": true
-    },
-
-    "status": {
-      ".read": true,
-      ".write": true
-    },
-    
-    "settings": {
-      ".read": true,
-      ".write": true
-    },
-    
-    "latestImage": {
-      ".read": true,
-      ".write": false
-    }
+    ".write": false
   }
 }
