@@ -46,7 +46,6 @@
         "projectId": "bc9ae65b-8b48-4bf7-adcd-dde1d50d4e63"
       },
       "firebase": {
-        "apiKey": "AIzaSyAx4DXvAsO-AlLCt-_omrw3K7z73MhqLQQ",
         "authDomain": "plantwateringdbase.firebaseapp.com",
         "databaseURL": "https://plantwateringdbase-default-rtdb.asia-southeast1.firebasedatabase.app",
         "projectId": "plantwateringdbase",
